@@ -1,0 +1,71 @@
+body {
+	background-color: #15171c;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.start h1 {
+	color: #c8c8c8;
+	display: flex;
+	justify-content: center;
+}
+
+.standard {
+	position: relative;
+	margin-top: 50px;
+}
+
+.artist_card {
+	position: absolute;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	cursor: pointer;
+	transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.artist_card:hover {
+	transform: scale(1.1); 
+}
+.artist_card:active {
+	transform: scale(1);
+	transition-duration: 0.1s; 
+}
+.standard:has(.artist_card:hover) .artist_card:not(:hover) {
+	opacity: 0.5;
+}
+
+.fludd {
+	top: 50px;
+	left: 300px;
+}
+
+.pharaoh {
+	top: 150px;
+	right: 300px;
+}
+
+.fludd .artist_photo img {
+	display: block;
+	border: 2px solid #7597bd;
+}
+
+.pharaoh .artist_photo img {
+	display: block;
+	border: 2px solid #C9C4BA;
+}
+
+.artist_photo img {
+	display: block;
+	width: 300px;
+	height: 400px;
+	object-fit: cover;
+}
+
+.pharaoh h2 {
+	color: #C9C4BA;
+	margin: 0;
+}
+
+.fludd h2 {
+	color: #7597bd;
+	margin: 0;
+}
