@@ -5,8 +5,21 @@ body {
 
 .start h1 {
 	color: #c8c8c8;
-	display: flex;
-	justify-content: center;
+	text-align: center;
+}
+
+.start h1 .title-fludd::selection {
+	background: #7597bd;
+	color: rgb(74, 93, 139);
+}
+
+.start h1 .title-pharaoh::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
+.start h1 .title-dash {
+	user-select: none;
+	-webkit-user-select: none;
 }
 
 .standard {
@@ -33,14 +46,28 @@ body {
 	opacity: 0.5;
 }
 
+.artist_photo img {
+	display: block;
+	width: 300px;
+	height: 400px;
+	object-fit: cover;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
 .fludd {
 	top: 50px;
 	left: 300px;
 }
 
-.pharaoh {
-	top: 150px;
-	right: 300px;
+.fludd h2 {
+	color: #7597bd;
+	margin: 0;
+}
+
+.fludd h2::selection {
+  background: #7597bd;
+	color: rgb(74, 93, 139);
 }
 
 .fludd .artist_photo img {
@@ -48,16 +75,9 @@ body {
 	border: 2px solid #7597bd;
 }
 
-.pharaoh .artist_photo img {
-	display: block;
-	border: 2px solid #C9C4BA;
-}
-
-.artist_photo img {
-	display: block;
-	width: 300px;
-	height: 400px;
-	object-fit: cover;
+.pharaoh {
+	top: 150px;
+	right: 300px;
 }
 
 .pharaoh h2 {
@@ -65,7 +85,12 @@ body {
 	margin: 0;
 }
 
-.fludd h2 {
-	color: #7597bd;
-	margin: 0;
+.pharaoh h2::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
+
+.pharaoh .artist_photo img {
+	display: block;
+	border: 2px solid #C9C4BA;
 }
