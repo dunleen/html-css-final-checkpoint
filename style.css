@@ -1,6 +1,68 @@
 body {
-	background-color: #15171c;
+	 background: #15171c;
 	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+	user-select: none;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 22% 35%, rgba(114, 168, 224, 0.16), transparent 48%),
+    radial-gradient(circle at 78% 65%, rgba(255, 255, 255, 0.08), transparent 48%);
+}
+
+.hero {
+	min-height: 100svh;
+  box-sizing: border-box;
+}
+.tag h1 {
+	color: #c8c8c8;
+	font-size: 350px;
+  margin: 0;
+	line-height: 0.60;
+	margin-left: -35px;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+.fluddtag {
+	color: #7597bd;
+	font-size: 100px;
+	font-weight: 900;
+	line-height: 2;
+	width: fit-content;
+	transition: margin-left 0.5s ease;
+	margin-left: -10px;
+}
+.fluddtag::selection {
+	background: #7597bd;
+	color: rgb(74, 93, 139);
+}
+.fluddtag:hover {
+	margin-left: 35px;
+}
+.pharaohtag {
+	color: #b0a081;
+	font-size: 100px;
+	font-weight: 900;
+	line-height: 0;
+	width: fit-content;
+	transition: margin-left 0.5s ease;
+	margin-left: -10px;
+}
+.pharaohtag::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
+.pharaohtag:hover {
+	margin-left: 35px;
+}
+
+.polosa {
+	border-top: 2px solid #707070;
+  padding-top: 50px;
 }
 
 .start h1 {
