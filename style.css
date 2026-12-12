@@ -230,21 +230,219 @@ section {
 	display: block;
 	border: 2px solid #C9C4BA;
 }
-.latest_artist_fludd {
+
+.latest_release_name {
+	text-align: center;
 	color: #c8c8c8;
+	margin-top: -40px;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+.release_row {
+	display: grid;
+	grid-template-columns: 240px auto;
+	grid-template-rows: max-content max-content;
+	align-content: start;
+	column-gap: 160px;
+	row-gap: 12px;
+}
+
+.release_row + .release_row {
+	margin-top: 96px;
+}
+
+.release_left {
+	grid-column: 1;
+	grid-row: 2;
+}
+
+.release_right,
+.resease_right {
+	grid-column: 2;
+	grid-row: 1 / 3;
+	align-self: center;
+	min-width: 0;
+}
+
+.latest_artist_fludd {
+	grid-column: 1;
+	grid-row: 1;
+	color: #E8CFA6;
 	font-size: 45px;
 	margin: 0;
 }
 
-.latest_photo_fludd img {
-	width: 300px;
-	height: 300px;
+.latest_artist_pharaoh {
+	grid-column: 1;
+	grid-row: 1;
+	color: #C9C4BA;
+	font-size: 45px;
+	margin: 0;
+}
+
+.latest_artist_fludd h2,
+.latest_artist_pharaoh h2 {
+	margin: 0;
+	line-height: 0.95;
+	white-space: nowrap;
+}
+
+.latest_artist_fludd::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
+
+.latest_artist_pharaoh::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
+
+.latest_photo_fludd {
+	position: relative;
+	width: 240px;
+	padding: 8px;
+	box-sizing: border-box;
+	background: rgba(255, 255, 255, 0.02);
+	border: 1px solid rgba(232, 207, 166, 0.24);
+	box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+}
+
+.latest_photo_pharaoh {
+	position: relative;
+	width: 240px;
+	padding: 8px;
+	box-sizing: border-box;
+	background: rgba(255, 255, 255, 0.02);
+	border: 1px solid rgba(201, 196, 186, 0.24);
+	box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+}
+
+.latest_photo_fludd img,
+.latest_photo_pharaoh img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1 / 1;
 	object-fit: cover;
 	user-select: none;
 	-webkit-user-select: none;
 }
+
+.latest_photo_fludd::before {
+	content: "";
+	position: absolute;
+	inset: -5px;
+	pointer-events: none;
+	background:
+		linear-gradient(#E8CFA6, #E8CFA6) top left / 14px 2px no-repeat,
+		linear-gradient(#E8CFA6, #E8CFA6) top left / 2px 14px no-repeat,
+		linear-gradient(#E8CFA6, #E8CFA6) bottom right / 14px 2px no-repeat,
+		linear-gradient(#E8CFA6, #E8CFA6) bottom right / 2px 14px no-repeat;
+	transition: inset 0.3s ease;
+}
+
+.latest_photo_pharaoh::before {
+	content: "";
+	position: absolute;
+	inset: -5px;
+	pointer-events: none;
+	background:
+		linear-gradient(#C9C4BA, #C9C4BA) top left / 14px 2px no-repeat,
+		linear-gradient(#C9C4BA, #C9C4BA) top left / 2px 14px no-repeat,
+		linear-gradient(#C9C4BA, #C9C4BA) bottom right / 14px 2px no-repeat,
+		linear-gradient(#C9C4BA, #C9C4BA) bottom right / 2px 14px no-repeat;
+	transition: inset 0.3s ease;
+}
+
+.latest_photo_fludd:hover::before,
+.latest_photo_pharaoh:hover::before {
+	inset: -9px;
+}
+
+.latest_name_fludd {
+	color: #D99B96;
+	font-size: 26px;
+	font-weight: 700;
+	white-space: nowrap;
+	margin: 10px 0 0;
+}
+
+.latest_name_fludd::selection {
+	background: #a47673;
+	color: #94685c;
+}
+
+.latest_name_pharaoh {
+	color: #B0A081;
+	font-size: 26px;
+	font-weight: 700;
+	white-space: nowrap;
+	margin: 10px 0 0;
+}
+
+.latest_name_fludd p,
+.latest_name_pharaoh p {
+	margin: 0;
+}
+
+.tracks {
+	color: #EAE4DC;
+	display: grid;
+	grid-auto-flow: column;
+	grid-template-rows: repeat(4, 54px);
+	grid-auto-columns: 250px;
+	column-gap: 48px;
+	row-gap: 12px;
+	word-spacing: 8px;
+	font-size: 18px;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
 .tracks p {
+	margin: 0;
 	border-bottom: 2px solid #696969;
-  padding-bottom: 4px;
-	width: fit-content
+	padding-bottom: 4px;
+	align-self: end;
+	transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.tracks p:hover {
+	transform: scale(1.05);
+}
+
+.track-meta {
+	display: block;
+	font-size: 14px;
+	white-space: nowrap;
+	word-spacing: normal;
+	color: #8F8A85;
+}
+
+.label-feat {
+	color: #D99B96;
+}
+
+.label-prod {
+	color: #7E93AC;
+}
+
+.guest-name,
+.producer-name {
+	color: #CFC8C0;
+}
+
+.latest_album_pharaoh .tracks {
+	grid-template-rows: repeat(7, 54px);
+	grid-auto-columns: 280px;
+	column-gap: 44px;
+}
+
+.latest_album_pharaoh .label-feat {
+	color: #B0A081;
+}
+
+.latest_album_pharaoh .label-prod {
+	color: #8A9099;
 }
