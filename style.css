@@ -469,7 +469,10 @@ section {
 	user-select: none;     
   -webkit-user-select: none;  
   -webkit-user-drag: none;   
-	
+	transition: scale 0.5s ease;
+}
+.personal_photo_fludd img:hover {
+	scale: 0.9;
 }
 
 .personal_infa {
