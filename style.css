@@ -137,7 +137,11 @@ section {
 	border-top: 2px solid #707070;
   padding-top: 50px;
 }
-
+.polosa2 {
+	border-top: 2px solid #707070;
+  margin-bottom: 50px;
+	margin-top: 120px;
+}
 .start h1 {
 	color: #c8c8c8;
 	text-align: center;
@@ -318,8 +322,7 @@ section {
 	box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
 }
 
-.latest_photo_fludd img,
-.latest_photo_pharaoh img {
+.latest_photo_fludd img, .latest_photo_pharaoh img {
 	display: block;
 	width: 100%;
 	height: auto;
@@ -385,6 +388,10 @@ section {
 .latest_name_pharaoh p {
 	margin: 0;
 }
+.latest_name_pharaoh::selection, .personal_name_fludd::selection, .title_popur h1::selection {
+	background: #C9C4BA;
+	color: #a28956;
+}
 
 .tracks {
 	color: #EAE4DC;
@@ -445,4 +452,110 @@ section {
 
 .latest_album_pharaoh .label-prod {
 	color: #8A9099;
+}
+
+.personal_name_fludd h1 {
+	font-size: 120px;
+	color: wheat;
+	text-align: center;
+	margin-top: -100px;
+}
+.personal_photo_fludd img {
+	width: 400px;
+	height: auto;
+	margin-left: 0px;
+	margin-top: -238px;
+	border-radius: 18px;
+	user-select: none;     
+  -webkit-user-select: none;  
+  -webkit-user-drag: none;   
+	
+}
+
+.personal_infa {
+	font-weight: 700;
+	font-size: 18px;
+	color: #e4e4e4;
+	line-height: 1px;
+	user-select: none;     
+  -webkit-user-select: none;  
+  -webkit-user-drag: none;    
+}
+.pers_do {
+	color: #c8c8c8;
+}
+.striming img {
+	width: 40px;
+	height: 40px;
+	width: 37px;
+  height: 37px;
+  object-fit: contain;
+	border-radius: 10px;
+  transition: 0.3s ease;
+	user-select: none;     
+  -webkit-user-select: none;  
+  -webkit-user-drag: none;   
+}
+.striming {
+  position: absolute;
+  left: 820px; 
+  top: 130px; 
+  display: flex;
+  gap: 20px;
+}
+
+.striming img:hover {
+	scale: 1.2;
+}
+
+.title_popur {
+	font-size: 16px;
+	color: wheat;
+	text-align: center;
+	margin-top: -300px;
+}
+
+.tracks_popur {
+	font-size: 12px;
+	color: wheat;
+	text-align: center;
+}
+.obloga img {
+	height: 35px;
+	height: 35px;
+	border-radius: 6px; 
+	user-select: none;     
+  -webkit-user-select: none;  
+  -webkit-user-drag: none;    
+}
+.track_personal {
+	display: grid;
+	grid-auto-flow: row;
+	grid-template-columns: 60px 1fr; 
+	align-items: center; 
+	transition: transform 0.5s ease;
+}
+.track_personal:hover {
+	transform: scale(1.1); 
+}
+
+.track_personal p {
+  margin: 0; 
+}
+.tracksp {
+	margin-left: 460px;
+	color: #EAE4DC;
+	display: grid;
+	grid-auto-flow: column;
+	grid-template-rows: repeat(5, 54px);
+	grid-auto-columns: 250px;
+	column-gap: 48px;
+	row-gap: 12px;
+	word-spacing: 8px;
+	font-size: 18px;
+	user-select: none;
+	-webkit-user-select: none;
+}
+html {
+  scroll-behavior: smooth;
 }
