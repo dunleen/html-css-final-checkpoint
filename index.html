@@ -96,52 +96,52 @@
 			<div class='resease_right'>
 				<div class='latest_album_fludd'>
 					<div class="tracks">
-						<p>
+						<p data-audio="assets\audio\fludd\NADEZDA.mp3">
 							<span class="track-title">1 Надежда</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span
 									class="producer-name">SAINT6</span></span>
 						</p>
-						<p>
-							<span class="track-title">2 FATHER</span>
+						<p data-audio="assets\audio\fludd\FATHER.mp3"">
+							<span class=" track-title">2 FATHER</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span class="producer-name">flaryxx,
 									baikoglory &amp; 1 more</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\LOVEANDHURDCORE.mp3">
 							<span class="track-title">3 Любовь и Хардкор</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span class="producer-name">Maxim
 									cd</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\codeGIASАС.mp3">
 							<span class="track-title">4 КОД ГИАС</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span class="producer-name">therealrazy,
 									Lawzy &amp; 1 more</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\VISOKO.mp3">
 							<span class="track-title">5 Высоко</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span
 									class="producer-name">yungjuzo</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\SALUT_PEOPLE.mp3">
 							<span class="track-title">6 Салют, Земляне!</span>
 							<span class="track-meta"><span class="label-feat">feat.</span> <span class="guest-name">CAKEBOY</span>,
 								<span class="label-prod">prod.</span> <span class="producer-name">CAKEBOY</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\PERIA.mp3">
 							<span class="track-title">7 Перье</span>
 							<span class="track-meta"><span class="label-feat">feat.</span> <span class="guest-name">SQWOZ BAB</span>,
 								<span class="label-prod">prod.</span> <span class="producer-name">KQWNTL</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\SUPERDAMA.mp3">
 							<span class="track-title">8 Супердама</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span class="producer-name">flaryxx &amp;
 									003jwat</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\MNOGO.mp3">
 							<span class="track-title">9 Много</span>
 							<span class="track-meta"><span class="label-feat">feat.</span> <span class="guest-name">ATL</span>, <span
 									class="label-prod">prod.</span> <span class="producer-name">yungjuzo</span></span>
 						</p>
-						<p>
+						<p data-audio="assets\audio\fludd\MURMANSK.mp3">
 							<span class="track-title">10 Мурманск</span>
 							<span class="track-meta"><span class="label-prod">prod.</span> <span class="producer-name">Sqweezey &amp;
 									flaryxx</span></span>
@@ -597,6 +597,31 @@
 			</div>
 			</div>
 		</section>
+
+		<div id="bottom-player" class="bottom-player">
+			<button id="play-pause-btn" class="player-btn-main" title="Пауза / Старт">
+				<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+					<rect x="6" y="4" width="4" height="16" rx="1"></rect>
+					<rect x="14" y="4" width="4" height="16" rx="1"></rect>
+				</svg>
+			</button>
+
+			<div class="player-track-info">
+				<span id="player-title" class="player-title">Название трека</span>
+			</div>
+
+			<div class="player-progress-wrap">
+				<span id="current-time" class="player-time">0:00</span>
+				<input type="range" id="seek-bar" class="player-seek" value="0" min="0" max="100" step="0.01">
+				<span id="duration-time" class="player-time">0:00</span>
+			</div>
+
+			<button id="close-player-btn" class="player-btn-close" title="Закрыть плеер">✕</button>
+		</div>
+</body>
+
+</html>
+<script src="script.js"></script>
 </body>
 
 </html>
